@@ -8,11 +8,12 @@ I work in **IT support and ERP coordination** across nine locations. I troublesh
 
 | Project | What you can do | Source |
 | --- | --- | --- |
-| [Personal portfolio](https://itsprithiviraj.github.io/) | Explore my experience and open both interactive demos. | [HTML](https://github.com/itsprithiviraj/itsprithiviraj.github.io/blob/main/index.html) |
-| [IT Helpdesk](https://itsprithiviraj.github.io/helpdesk.html) | Assign a ticket, change its priority and record how you fixed the issue. | [Code](https://github.com/itsprithiviraj/itsprithiviraj.github.io/blob/main/helpdesk.html) |
-| [IT Asset Manager](https://itsprithiviraj.github.io/assets.html) | Find an available laptop, assign it and export a filtered inventory. | [Code](https://github.com/itsprithiviraj/itsprithiviraj.github.io/blob/main/assets.html) |
+| [Personal portfolio](https://itsprithiviraj.github.io/itsprithiviraj./) | Explore my experience and download my résumé and try three demos. | [HTML](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/index.html) |
+| [IT Helpdesk](https://itsprithiviraj.github.io/itsprithiviraj./helpdesk.html) | Assign a ticket, change its priority and record how you fixed the issue. | [Code](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/helpdesk.html) |
+| [IT Asset Manager](https://itsprithiviraj.github.io/itsprithiviraj./assets.html) | Find an available laptop, assign it and export a filtered inventory. | [Code](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/assets.html) |
+| [ERP Collections](https://itsprithiviraj.github.io/itsprithiviraj./#projects) | Choose Open report to compare monthly fees and export balances. | [Code](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/index.html) |
 
-Both demos use fictional records and save changes in your browser. [View the shared JavaScript](https://github.com/itsprithiviraj/itsprithiviraj.github.io/blob/main/app.js).
+All three demos use fictional records. The helpdesk and inventory save edits in your browser. [View the shared JavaScript](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/app.js).
 
 ## What I work with
 
