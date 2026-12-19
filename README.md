@@ -1,4 +1,4 @@
-![A. Prithivi Raj • IT Support and ERP Coordinator • Chennai, India](./banner.svg)
+![A. Prithivi Raj • IT Support and ERP Coordinator • Chennai, India](https://raw.githubusercontent.com/itsprithiviraj/itsprithiviraj/4a71c88a8e857448aaa2b82417752117ddad6a61/banner.svg)
 
 ## Hi, I’m Prithivi 👋
 
