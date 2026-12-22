@@ -6,6 +6,12 @@
 
 I work in **IT support and ERP coordination** across nine locations. I troubleshoot devices and networks, resolve ERP login issues and help teams check attendance and fee records before monthly reporting.
 
+## Featured project · Prithivi IT Support
+
+I built a dashboard to manage support tickets, equipment and repairs across nine campuses and headquarters. From the campus summary, I can select a tablet and mobile phone count, check each device’s status and export the filtered list as a CSV.
+
+**Built with** JavaScript, Cloudflare Workers and D1. The dashboard is private to protect staff and equipment records.
+
 ## Try my projects
 
 | Project | What you can do | Source |
