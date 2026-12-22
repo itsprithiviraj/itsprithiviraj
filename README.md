@@ -1,5 +1,7 @@
 ![A. Prithivi Raj • IT Support and ERP Coordinator • Chennai, India](https://raw.githubusercontent.com/itsprithiviraj/itsprithiviraj/4a71c88a8e857448aaa2b82417752117ddad6a61/banner.svg)
 
+### [View my IT Support Portfolio](https://itsprithiviraj.github.io/itsprithiviraj./)
+
 ## Hi, I’m Prithivi 👋
 
 I work in **IT support and ERP coordination** across nine locations. I troubleshoot devices and networks, resolve ERP login issues and help teams check attendance and fee records before monthly reporting.
@@ -8,10 +10,9 @@ I work in **IT support and ERP coordination** across nine locations. I troublesh
 
 | Project | What you can do | Source |
 | --- | --- | --- |
-| [Personal portfolio](https://itsprithiviraj.github.io/itsprithiviraj./) | Explore my experience and download my résumé and try three demos. | [HTML](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/index.html) |
 | [IT Helpdesk](https://itsprithiviraj.github.io/itsprithiviraj./helpdesk.html) | Assign a ticket, change its priority and record how you fixed the issue. | [Code](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/helpdesk.html) |
 | [IT Asset Manager](https://itsprithiviraj.github.io/itsprithiviraj./assets.html) | Find an available laptop, assign it and export a filtered inventory. | [Code](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/assets.html) |
-| [ERP Collections](https://itsprithiviraj.github.io/itsprithiviraj./#projects) | Choose Open report to compare monthly fees and export balances. | [Code](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/index.html) |
+| [ERP Collections](https://itsprithiviraj.github.io/itsprithiviraj./collections.html) | Compare monthly fees and export balances. | [Code](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/collections.html) |
 
 All three demos use fictional records. The helpdesk and inventory save edits in your browser. [View the shared JavaScript](https://github.com/itsprithiviraj/itsprithiviraj./blob/main/app.js).
 
