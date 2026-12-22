@@ -1,4 +1,4 @@
-[![Prithivi Raj · IT Support and ERP Coordinator](./banner.svg)](https://itsprithiviraj.github.io/itsprithiviraj./)
+[![Prithivi Raj · IT Support and ERP Coordinator](https://raw.githubusercontent.com/itsprithiviraj/itsprithiviraj/58e99f32ac5de00ca8a2f476dbb442181a66a60d/work-showcase.svg)](https://itsprithiviraj.github.io/itsprithiviraj./)
 
 ### [View my IT Support Portfolio](https://itsprithiviraj.github.io/itsprithiviraj./)
 
