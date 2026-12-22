@@ -6,11 +6,15 @@
 
 I work in **IT support and ERP coordination** across nine locations. I troubleshoot devices and networks, resolve ERP login issues and help teams check attendance and fee records before monthly reporting.
 
-## Featured project · [Prithivi IT Support](https://heguru-it-desk-pr.heguruindia-9513.chatgpt.site/)
+## Featured project · Prithivi IT Support
 
-I built a dashboard to manage support tickets, equipment and repairs across nine campuses and headquarters. From the campus summary, I can select a tablet and mobile phone count, check each device’s status and export the filtered list as a CSV.
+I built a dashboard to manage support tickets, assets and repairs across nine campuses and headquarters. Selecting a campus’s tablet and phone count opens a filtered device list that I can export as a CSV.
 
-**Built with** JavaScript, Cloudflare Workers and D1. The dashboard is private to protect staff and equipment records.
+**JavaScript · Cloudflare Workers · D1**
+
+[![Open Project](https://img.shields.io/badge/Open%20Project-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prithivi-it-support.heguruindia-9513.chatgpt.site/) [![View Code](https://img.shields.io/badge/View%20Code-116B47?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsprithiviraj/itsprithiviraj/blob/main/prithivi-it-support.js)
+
+The dashboard requires authorised access. The public code sample shows how device filters and campus totals work using fictional records.
 
 ## What I work with
 
