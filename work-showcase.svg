@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="324" viewBox="0 0 1200 324">
-<title>Prithivi Raj — IT Support & ERP Coordinator</title>
+<title>Prithivi Raj — IT Support &amp; ERP Coordinator</title>
 <defs>
 <clipPath id="edge"><rect width="1200" height="324" rx="18"/></clipPath>
 <linearGradient id="fade"><stop offset=".43" stop-color="#05090e"/><stop offset=".52" stop-color="#05090e" stop-opacity=".95"/><stop offset=".66" stop-color="#05090e" stop-opacity="0"/></linearGradient>
@@ -18,7 +18,7 @@
 <path d="M57 42l10 8-10 8m17 0h11" stroke="#47edac" fill="none" stroke-linecap="round" stroke-width="3"/>
 <text x="102" y="56" fill="#56edb0" font-size="17" font-weight="700" letter-spacing="3">IT OPERATIONS</text>
 <text x="51" y="148" fill="#f6f9ff" font-weight="700" font-size="88" letter-spacing="-4">Prithivi Raj<tspan fill="#47edac">.</tspan></text>
-<text x="55" y="201" font-weight="700" font-size="34" fill="#78afff">IT Support & ERP Coordinator</text>
+<text x="55" y="201" font-weight="700" font-size="34" fill="#78afff">IT Support &amp; ERP Coordinator</text>
 <g class="slide first" style="animation-delay:-15s"><text x="56" y="264" fill="#59f0b2" font-size="18" font-weight="bold" letter-spacing="1">01 / 06</text><text x="153" y="264" fill="#eff4ff" font-size="24">On-site IT support</text></g><g class="slide " style="animation-delay:-12.5s"><text x="56" y="264" fill="#59f0b2" font-size="18" font-weight="bold" letter-spacing="1">02 / 06</text><text x="153" y="264" fill="#eff4ff" font-size="24">Network setup</text></g><g class="slide " style="animation-delay:-10s"><text x="56" y="264" fill="#59f0b2" font-size="18" font-weight="bold" letter-spacing="1">03 / 06</text><text x="153" y="264" fill="#eff4ff" font-size="24">ERP application support</text></g><g class="slide " style="animation-delay:-7.5s"><text x="56" y="264" fill="#59f0b2" font-size="18" font-weight="bold" letter-spacing="1">04 / 06</text><text x="153" y="264" fill="#eff4ff" font-size="24">Desktop maintenance</text></g><g class="slide " style="animation-delay:-5s"><text x="56" y="264" fill="#59f0b2" font-size="18" font-weight="bold" letter-spacing="1">05 / 06</text><text x="153" y="264" fill="#eff4ff" font-size="24">CCTV monitoring</text></g><g class="slide " style="animation-delay:-2.5s"><text x="56" y="264" fill="#59f0b2" font-size="18" font-weight="bold" letter-spacing="1">06 / 06</text><text x="153" y="264" fill="#eff4ff" font-size="24">Wi-Fi troubleshooting</text></g>
 <path d="M56 288H529" stroke="#1a2a38" stroke-width="3"/><rect x="56" y="286.5" height="3" width="473" fill="url(#accent)" class="progress"/>
 </g></svg>
